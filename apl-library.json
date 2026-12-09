@@ -1,20 +1,20 @@
 {
-  "name": "icecream",
-  "package": "icecream",
-  "version": "1.0.0",
-  "title": "مكتبة icecream — مكتبة icecream للغة APL للغة APL",
-  "description": "مكتبة icecream للغة APL. كلمات عربية للغة APL تلف حزمة icecream.",
-  "entry": "icecream_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "icecream"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "icecream"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-icecream"
+ "name": "icecream",
+ "package": "icecream",
+ "version": "1.0.0",
+ "title": "مكتبة icecream للغة APL",
+ "description": "مكتبة icecream للغة APL. كلمات عربية للغة APL تلف حزمة icecream.",
+ "entry": "icecream_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "icecream"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "icecream"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-icecream"
 }
