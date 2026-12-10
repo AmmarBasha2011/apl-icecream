@@ -3,7 +3,7 @@
  "package": "icecream",
  "version": "1.0.0",
  "title": "مكتبة icecream للغة APL",
- "description": "مكتبة icecream للغة APL. كلمات عربية للغة APL تلف حزمة icecream.",
+ "description": "فحص المتغيّرات أثناء التنقيح بأسماء عربية: تثبيت الدالة وتلوين المخرجات.",
  "entry": "icecream_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
